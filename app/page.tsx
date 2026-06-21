@@ -14,7 +14,7 @@ export default function Home() {
   );
 
   return (
-    <main className="flex flex-col h-screen bg-gray-950 text-white">
+    <main className="flex flex-col h-screen bg-gray-1050 text-white">
       {/* Minimal header */}
       <header className="flex items-center justify-between px-6 py-3 border-b border-gray-800">
         <h1 className="text-xl font-bold tracking-tight">
